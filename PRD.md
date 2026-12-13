@@ -28,5 +28,5 @@ shoaib-dev/
 ```
 
 ## 3. Resume & Profile Image
-- **Resume Link**: Configured in `src/data/portfolioData.ts` (`https://drive.google.com/file/d/1ZBtDTQiyjJ7wYqy10N3IkqQNxfDruoHv/view?usp=sharing`).
+- **Resume Link**: Configured in `src/data/portfolioData.ts` (`https://drive.google.com/file/d/1gEYEy6a97qur-Je_jfhKF3kZT7CL5DNs/view?usp=sharing`).
 - **Portrait Photo**: Drop `profile.jpg` into `public/profile.jpg`. While missing, the Hero renders a clean developer monogram fallback frame.

@@ -82,7 +82,7 @@ export const PORTFOLIO_DATA = {
     linkedin: 'https://www.linkedin.com/in/shoaib-al-dev/',
     github: 'https://github.com/Shoaib-al',
     resumeUrl:
-      'https://drive.google.com/file/d/1ZBtDTQiyjJ7wYqy10N3IkqQNxfDruoHv/view?usp=sharing',
+      'https://drive.google.com/file/d/1gEYEy6a97qur-Je_jfhKF3kZT7CL5DNs/view?usp=sharing',
     profileImage: '/profilepic.jpg',
     languages: [
       { name: 'Bengali', level: 'Native' },
