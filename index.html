@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoaib Al Mahmud Showrov — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Shoaib Al Mahmud Showrov, a Frontend Developer and final-year CSE undergraduate at BUBT building responsive web interfaces with React.js, TypeScript, Tailwind CSS, REST APIs, and Firebase."
+    />
+    <meta name="theme-color" content="#0EA5E9" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('theme');
+          var root = document.documentElement;
+          if (savedTheme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F4F8FC] text-slate-900 antialiased selection:bg-sky-500/20 selection:text-sky-900 dark:bg-[#070B14] dark:text-slate-100 dark:selection:bg-sky-500/30 dark:selection:text-sky-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
