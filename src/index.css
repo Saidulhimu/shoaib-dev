@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Architectural developer grid */
+.bg-dev-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(14, 165, 233, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.065) 1px, transparent 1px);
+}
+
+.dark .bg-dev-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.055) 1px, transparent 1px);
+}
+
+/* Luminous atmospheric backdrop */
+.bg-atmosphere {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% 12%, rgba(14, 165, 233, 0.14), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 85% 28%, rgba(56, 189, 248, 0.12), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 85%, rgba(99, 102, 241, 0.07), transparent 75%);
+}
+
+.dark .bg-atmosphere {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% 12%, rgba(14, 165, 233, 0.12), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 85% 28%, rgba(56, 189, 248, 0.09), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 50% 85%, rgba(99, 102, 241, 0.08), transparent 75%);
+}
+
+/* Marquee infinite animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+  }
+}
